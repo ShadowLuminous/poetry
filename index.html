@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Soft Spoken Poetry by Dhesin Moodley - An intimate collection of my poetry, where love, loss, and life’s quiet moments find a voice.">
+    <meta name="keywords" content="Dhesin Moodley, Soft Spoken Poetry, poems, poetry, heartfelt, emotional, verse, literature">
+    <meta name="author" content="Dhesin Moodley">
+    <meta property="og:title" content="Soft Spoken Poetry by Dhesin Moodley">
+    <meta property="og:description" content="An intimate collection of my poetry, where love, loss, and life’s quiet moments find a voice.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://poetry.dhesin.com/"> <!-- Replace with actual URL -->
+    <meta property="og:image" content="https://poetry.dhesin.com/logo.png"> <!-- Replace with actual image -->
+    <title>Soft Spoken Poetry by Dhesin Moodley</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16" />
+</head>
+<body>
+    <header>
+        <h1>Soft Spoken Poetry</h1>
+        <div class="filter-controls">
+            <div class="menu-icon" id="menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="year-filter-menu" id="year-filter-menu">
+                <ul id="year-list">
+                    <!-- Year filter options will be loaded here -->
+                </ul>
+            </div>
+            <input type="text" id="search-input" placeholder="Search by title...">
+            <input type="date" id="date-filter">
+            <button id="clear-filters">Clear Filters</button>
+        </div>
+    </header>
+    <main id="poem-container">
+        <!-- Poems will be loaded here -->
+    </main>
+    <div id="loading-indicator" class="loading-indicator">Loading more poems...</div>
+    <button id="scroll-to-top" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    <footer>
+        <p>&copy; <span id="current-year"></span> | Soft Spoken Poetry</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
